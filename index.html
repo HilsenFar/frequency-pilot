@@ -12,10 +12,17 @@
 <meta property="og:title" content="Frequency Pilot — Dodge the Music">
 <meta property="og:description" content="One song becomes four frequency-band levels. A free experimental rhythm-dodge tunnel game for Windows built with Python + pygame.">
 <meta property="og:image" content="https://frequencypilot.gitato.net/og-cover.png">
+<meta property="og:url" content="https://frequencypilot.gitato.net/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Frequency Pilot — neon tunnel with the game title">
+<link rel="canonical" href="https://frequencypilot.gitato.net/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0A0C10">
 
 <!-- GITATO Design System v2 — loaded first so this page can override it. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="ds.css">
 <style>
   /* ── Surface-local only. Substrate, ink, edges, type, motion and focus all
@@ -58,7 +65,8 @@
      An inset ring lives inside the clip and cannot be lost. The two custom
      properties are the ones ds.css already flips on a lit face (gap → white,
      ink → near-black); this is the first thing that actually reads them. */
-  a.gt-plate:focus-visible{
+  a.gt-plate:focus-visible,
+  a.gt-plate:hover:focus-visible{
     box-shadow:
       inset 0 0 0 3px var(--gt-focus-gap),
       inset 0 0 0 6px var(--gt-focus-ink);
@@ -112,6 +120,7 @@
   .hero .tag em{color:var(--gt-sig-2-ink);font-style:normal;font-weight:700}
   .cta-row{margin-top:var(--gt-s-6);display:flex;gap:var(--gt-s-3);justify-content:center;flex-wrap:wrap}
   .btn-lg{padding:16px 28px;font-size:var(--gt-t-md)}
+  @media (max-width:480px){ .btn-lg{padding:14px 18px;font-size:var(--gt-t-sm);width:100%;max-width:340px} }
   .meta-row{
     margin-top:var(--gt-s-5);
     display:flex;flex-wrap:wrap;gap:var(--gt-s-2);justify-content:center;
@@ -586,13 +595,14 @@
     </div>
   </div>
   <a class="gt-plate btn-lg" href="./FrequencyPilot-win64.zip" download>
-    <svg class="gi" aria-hidden="true"><use href="icons.svg#gi-download"></use></svg>Download FrequencyPilot-win64.zip
+    <svg class="gi" aria-hidden="true"><use href="icons.svg#gi-download"></use></svg>Download for Windows
   </a>
 </section>
 
 <footer>
   <p><strong>FREQUENCY PILOT</strong> &mdash; a free experimental rhythm-dodge game built with Python, pygame, numpy &amp; yt-dlp.</p>
   <p style="margin-top:.5rem">Inspired by BeatSurfer (Beat Games) and Starfox (Nintendo). Not affiliated with either. All audio is fetched on demand from the URL you provide and cached only temporarily.</p>
+  <p style="margin-top:var(--gt-s-2)">&copy; HilsenFar &middot; <a href="https://gitato.net">gitato.net</a> &middot; <a href="https://github.com/HilsenFar">github.com/HilsenFar</a></p>
 </footer>
 
 <script>
