@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Frequency Pilot — Dodge the Music</title>
-<meta name="description" content="Frequency Pilot is a free experimental rhythm-dodge game for Windows. Paste any YouTube or SoundCloud URL and one song becomes four frequency-band levels. Pick an animal pilot and fly the tunnel.">
+<title>Frequency Pilot · Dodge the Music</title>
+<meta name="description" content="Frequency Pilot is a free experimental rhythm-dodge game for Windows. Drop an audio file or paste a YouTube or SoundCloud link, and one song becomes four frequency-band levels. Pick an animal pilot and fly the tunnel.">
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Frequency Pilot — Dodge the Music">
-<meta property="og:description" content="One song becomes four frequency-band levels. A free experimental rhythm-dodge tunnel game for Windows built with Python + pygame.">
+<meta property="og:title" content="Frequency Pilot · Dodge the Music">
+<meta property="og:description" content="One song becomes four frequency-band levels. A free experimental rhythm-dodge tunnel game for Windows, built with Python and pygame.">
 <meta property="og:image" content="https://frequencypilot.gitato.net/og-cover.png">
 <meta property="og:url" content="https://frequencypilot.gitato.net/">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Frequency Pilot — neon tunnel with the game title">
+<meta property="og:image:alt" content="Frequency Pilot: neon tunnel with the game title">
 <link rel="canonical" href="https://frequencypilot.gitato.net/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0A0C10">
@@ -121,6 +121,9 @@
   .cta-row{margin-top:var(--gt-s-6);display:flex;gap:var(--gt-s-3);justify-content:center;flex-wrap:wrap}
   .btn-lg{padding:16px 28px;font-size:var(--gt-t-md)}
   @media (max-width:480px){ .btn-lg{padding:14px 18px;font-size:var(--gt-t-sm);width:100%;max-width:340px} }
+  .mobile-note{display:none;margin:14px 0 0;color:var(--gt-ink-2);font-size:var(--gt-t-sm);max-width:44ch}
+  .mobile-note a{color:var(--gt-sig-ink)}
+  @media (pointer: coarse){ .mobile-note{display:block} }
   .meta-row{
     margin-top:var(--gt-s-5);
     display:flex;flex-wrap:wrap;gap:var(--gt-s-2);justify-content:center;
@@ -395,6 +398,7 @@
         <svg class="gi" aria-hidden="true"><use href="icons.svg#gi-chevron-down"></use></svg>How it works
       </a>
     </div>
+    <p class="mobile-note">Frequency Pilot runs on Windows PCs. On a phone, play <a href="https://beatsurfer.gitato.net">BeatSurfer</a> in your browser instead.</p>
     <div class="meta-row">
       <span class="gt-badge"><svg class="gi gi--sm" aria-hidden="true"><use href="icons.svg#gi-download"></use></svg>FrequencyPilot-win64.zip</span>
       <span class="gt-badge"><svg class="gi gi--sm" aria-hidden="true"><use href="icons.svg#gi-hex"></use></svg>Windows 10 / 11 (64-bit)</span>
@@ -408,7 +412,7 @@
 
 <section id="how">
   <h2 class="sec-title t-cyan">How it works</h2>
-  <p class="sec-sub">Frequency Pilot turns any track into a procedurally generated dodge-tunnel. No level packs, no editors — the music is the level.</p>
+  <p class="sec-sub">Frequency Pilot turns any track into a procedurally generated dodge-tunnel. The music is the level: no level packs, no editors.</p>
   <div class="steps">
     <div class="step"><span class="num gt-num">1</span>
       <h3>Feed it a song</h3>
@@ -416,7 +420,7 @@
     </div>
     <div class="step"><span class="num gt-num">2</span>
       <h3>Get four levels</h3>
-      <p>The track is split into four frequency bands — Bass, Mid, High-Mid and Treble. Each band becomes its own level with its own obstacle style.</p>
+      <p>The track is split into four frequency bands: Bass, Mid, Hi-Mid and Treble. Each band becomes its own level with its own obstacle style.</p>
     </div>
     <div class="step"><span class="num gt-num">3</span>
       <h3>Pick your pilot</h3>
@@ -482,7 +486,7 @@
 
 <section>
   <h2 class="sec-title t-orange">Choose your pilot</h2>
-  <p class="sec-sub">Five animal pilots, Starfox-catalog style. Stats change how the tunnel feels.</p>
+  <p class="sec-sub">Five animal pilots. Their stats change how the tunnel feels.</p>
   <p class="pilot-hint">
     <svg class="gi gi--sm" aria-hidden="true"><use href="icons.svg#gi-chevron-left"></use></svg>
     swipe the table
@@ -547,7 +551,7 @@
   <div class="feats">
     <div class="feat">
       <span class="feat-ic" aria-hidden="true"><svg class="gi"><use href="icons.svg#gi-hex"></use></svg></span>
-      <div><h3>Procedural everything</h3><p>Tunnel, obstacles, particles and ships are all drawn in code — no asset packs. Pure neon geometry at 60 fps.</p></div>
+      <div><h3>Procedural everything</h3><p>Tunnel, obstacles, particles and ships are all drawn in code, with no asset packs. Pure neon geometry at 60 fps.</p></div>
     </div>
     <div class="feat">
       <span class="feat-ic" aria-hidden="true"><svg class="gi"><use href="icons.svg#gi-waveform"></use></svg></span>
@@ -567,14 +571,14 @@
     </div>
     <div class="feat">
       <span class="feat-ic" aria-hidden="true"><svg class="gi"><use href="icons.svg#gi-download"></use></svg></span>
-      <div><h3>Zero install</h3><p>One portable .exe. Unzip, run, paste a URL, fly.</p></div>
+      <div><h3>Zero install</h3><p>One portable .exe. Unzip, run, drop in a song, fly.</p></div>
     </div>
   </div>
 </section>
 
 <section id="download" class="dl-final">
   <h2 class="sec-title t-cyan">Get Frequency Pilot</h2>
-  <p class="sec-sub">Free experimental build — expect rough edges, and let the music do the level design.</p>
+  <p class="sec-sub">Free experimental build. Expect rough edges, and let the music do the level design.</p>
   <div class="req-box gt-riveted" style="text-align:left;max-width:640px;margin:0 auto 2.2rem">
     <span class="gt-rivet" aria-hidden="true"></span>
     <div class="gt-hazard gt-hazard--inert" aria-hidden="true"></div>
@@ -584,14 +588,14 @@
     </div>
     <ul>
       <li><svg class="gi gi--sm" aria-hidden="true"><use href="icons.svg#gi-hex"></use></svg><b>OS</b> <span>Windows 10 / 11 (64-bit)</span></li>
-      <li><svg class="gi gi--sm" aria-hidden="true"><use href="icons.svg#gi-build"></use></svg><b>Runtime</b> <span>None — self-contained .exe (Python bundled inside)</span></li>
-      <li><svg class="gi gi--sm" aria-hidden="true"><use href="icons.svg#gi-music"></use></svg><b>Audio backend</b> <span>ffmpeg required on your PATH (not bundled) — <a href="https://ffmpeg.org/download.html">ffmpeg.org <svg class="gi gi--sm" aria-hidden="true"><use href="icons.svg#gi-external"></use></svg></a></span></li>
+      <li><svg class="gi gi--sm" aria-hidden="true"><use href="icons.svg#gi-build"></use></svg><b>Runtime</b> <span>None: a self-contained .exe with Python inside</span></li>
+      <li><svg class="gi gi--sm" aria-hidden="true"><use href="icons.svg#gi-music"></use></svg><b>Audio</b> <span>Audio files (WAV, FLAC, OGG, MP3) work as they are. YouTube and SoundCloud links need ffmpeg on your PATH (not bundled): <a href="https://ffmpeg.org/download.html">ffmpeg.org <svg class="gi gi--sm" aria-hidden="true"><use href="icons.svg#gi-external"></use></svg></a></span></li>
       <li><svg class="gi gi--sm" aria-hidden="true"><use href="icons.svg#gi-globe"></use></svg><b>Network</b> <span>Internet connection for YouTube / SoundCloud loading</span></li>
-      <li><svg class="gi gi--sm" aria-hidden="true"><use href="icons.svg#gi-keyboard"></use></svg><b>Input</b> <span>Keyboard — WASD / arrow keys, ESC to pause</span></li>
+      <li><svg class="gi gi--sm" aria-hidden="true"><use href="icons.svg#gi-keyboard"></use></svg><b>Input</b> <span>Keyboard (WASD or arrow keys, ESC to pause) or a gamepad</span></li>
     </ul>
     <div class="note">
       <svg class="gi" aria-hidden="true"><use href="icons.svg#gi-warning"></use></svg>
-      <p><b>Heads up:</b> this is a free, experimental, unsigned build. Windows SmartScreen may warn on first run — choose "More info &rarr; Run anyway". Audio is cached to your temp folder during analysis and removed on exit.</p>
+      <p><b>Heads up:</b> this is a free, experimental, unsigned build. Windows SmartScreen may warn on first run: choose "More info &rarr; Run anyway". Link audio is downloaded to a temp folder for analysis and deleted right after decoding.</p>
     </div>
   </div>
   <a class="gt-plate btn-lg" href="./FrequencyPilot-win64.zip" download>
@@ -600,8 +604,8 @@
 </section>
 
 <footer>
-  <p><strong>FREQUENCY PILOT</strong> &mdash; a free experimental rhythm-dodge game built with Python, pygame, numpy &amp; yt-dlp.</p>
-  <p style="margin-top:.5rem">Inspired by BeatSurfer (Beat Games) and Starfox (Nintendo). Not affiliated with either. All audio is fetched on demand from the URL you provide and cached only temporarily.</p>
+  <p><strong>FREQUENCY PILOT</strong>: a free experimental rhythm-dodge game built with Python, pygame, numpy, soundfile and yt-dlp.</p>
+  <p style="margin-top:.5rem">Sister project of <a href="https://beatsurfer.gitato.net">BeatSurfer</a>. Star Fox is a trademark of Nintendo; Frequency Pilot is not affiliated with Nintendo. Link audio is downloaded only for analysis and deleted right after.</p>
   <p style="margin-top:var(--gt-s-2)">&copy; HilsenFar &middot; <a href="https://gitato.net">gitato.net</a> &middot; <a href="https://github.com/HilsenFar">github.com/HilsenFar</a></p>
 </footer>
 
